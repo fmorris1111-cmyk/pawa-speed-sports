@@ -85,6 +85,7 @@
         "images_YnJcnr",
         "images_3WfCe3"
       ],
+      "disabled": true,
       "name": "BF - Mobile Hero",
       "settings": {
         "cols_d": "3",
@@ -172,7 +173,6 @@
         "images_zrdmB9",
         "images_77DrEQ"
       ],
-      "disabled": true,
       "name": "Mobile Hero",
       "settings": {
         "cols_d": "3",
@@ -260,6 +260,7 @@
         "images_yj6GE7",
         "images_7QbnRH"
       ],
+      "disabled": true,
       "name": "BF - Desktop Hero",
       "settings": {
         "cols_d": "3",
@@ -347,7 +348,6 @@
         "images_nNNDNA",
         "images_rHgetF"
       ],
-      "disabled": true,
       "name": "Desktop Hero",
       "settings": {
         "cols_d": "3",
